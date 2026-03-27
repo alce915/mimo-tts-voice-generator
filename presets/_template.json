@@ -1,0 +1,10 @@
+﻿{
+  "name": "new_character_v1",
+  "personaFile": "..\\人设资料\\角色名.v1.tts.md",
+  "voice": "default_zh",
+  "trimStartMs": 20,
+  "trimEndMs": 30,
+  "padStartMs": 220,
+  "padEndMs": 320
+}
+
